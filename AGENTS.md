@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the storefront presentation in src/components/storefront.tsx and shopping calculations in src/lib/shop.ts so pricing and quiz rules can be independently tested.
+- Use URL search state for the collection category so filters survive sharing and browser navigation.
+- Until Shopify is approved and connected, products and checkout are explicitly previews; never collect payment details or claim orders or newsletter subscriptions were submitted.
+- Keep all storefront colors and typefaces in semantic src/styles.css tokens for a consistent editorial identity.
